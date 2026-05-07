@@ -1,0 +1,58 @@
+{
+    // ------------------------------------------------------------
+    // PYTHON CONFIGURATION
+    // ------------------------------------------------------------
+    "python.defaultInterpreterPath": "/usr/bin/python3",
+    "python.terminal.activateEnvironment": false,
+    // Make Pylance recognize ROS 2 Python packages
+    "python.analysis.extraPaths": [
+        "/home/macla/ROS_Project/build/ros_project_bringup",
+        "/home/macla/ROS_Project/install/ros_project_bringup/lib/python3.10/site-packages",
+        "/home/macla/ROS_Project/build/my-test-package",
+        "/home/macla/ROS_Project/install/my-test-package/lib/python3.10/site-packages",
+        "/home/macla/ROS_Project/build/localisation_ekf",
+        "/home/macla/ROS_Project/install/localisation_ekf/lib/python3.10/site-packages",
+        "/home/macla/ROS_Project/build/data_simulator",
+        "/home/macla/ROS_Project/install/data_simulator/lib/python3.10/site-packages",
+        "/opt/ros/humble/lib/python3.10/site-packages",
+        "/opt/ros/humble/local/lib/python3.10/dist-packages"
+    ],
+    "python.autoComplete.extraPaths": [
+        "/home/macla/ROS_Project/build/ros_project_bringup",
+        "/home/macla/ROS_Project/install/ros_project_bringup/lib/python3.10/site-packages",
+        "/home/macla/ROS_Project/build/my-test-package",
+        "/home/macla/ROS_Project/install/my-test-package/lib/python3.10/site-packages",
+        "/home/macla/ROS_Project/build/localisation_ekf",
+        "/home/macla/ROS_Project/install/localisation_ekf/lib/python3.10/site-packages",
+        "/home/macla/ROS_Project/build/data_simulator",
+        "/home/macla/ROS_Project/install/data_simulator/lib/python3.10/site-packages",
+        "/opt/ros/humble/lib/python3.10/site-packages",
+        "/opt/ros/humble/local/lib/python3.10/dist-packages"
+    ],
+    "python.analysis.useLibraryCodeForTypes": true,
+    "python.analysis.typeCheckingMode": "off",
+    // ------------------------------------------------------------
+    // TERMINAL CONFIGURATION
+    // ------------------------------------------------------------
+    "terminal.integrated.env.linux": {
+        "ROS_DISTRO": "humble"
+    },
+    "terminal.integrated.defaultProfile.linux": "bash",
+    "terminal.integrated.profiles.linux": {
+        "bash": {
+            "path": "/bin/bash",
+            "args": [
+                "-i"
+            ]
+        }
+    },
+    // ------------------------------------------------------------
+    // ROS EXTENSION CONFIG
+    // ------------------------------------------------------------
+    "ros.distroBashExecutable": "/bin/bash",
+    "ros.rosSetupScripts": [
+        "/opt/ros/humble/setup.bash",
+        "${workspaceFolder}/install/setup.bash"
+    ],
+    "ROS2.distro": "humble",
+}

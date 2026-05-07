@@ -1,0 +1,74 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Run imu_generator (ROS2)",
+            "type": "python",
+            "request": "launch",
+            "program": "/opt/ros/humble/bin/ros2",
+            "args": [
+                "run",
+                "data_simulator",
+                "imu_generator",
+                "--ros-args",
+                "-p",
+                "use_sim_time:=true"
+            ],
+            "console": "integratedTerminal",
+            "env": {
+                "PYTHONUNBUFFERED": "1"
+            }
+        },
+        {
+            "name": "Run raw_integrator (ROS2)",
+            "type": "python",
+            "request": "launch",
+            "program": "/opt/ros/humble/bin/ros2",
+            "args": [
+                "run",
+                "data_simulator",
+                "raw_integrator",
+                "--ros-args",
+                "-p",
+                "use_sim_time:=true"
+            ],
+            "console": "integratedTerminal",
+            "env": {
+                "PYTHONUNBUFFERED": "1"
+            }
+        },
+        {
+            "name": "Run ekf_node (ROS2)",
+            "type": "python",
+            "request": "launch",
+            "program": "/opt/ros/humble/bin/ros2",
+            "args": [
+                "run",
+                "localisation_ekf",
+                "ekf_node",
+                "--ros-args",
+                "-p",
+                "use_sim_time:=true"
+            ],
+            "console": "integratedTerminal",
+            "env": {
+                "PYTHONUNBUFFERED": "1"
+            }
+        },
+        {
+            "name": "Run full ROS launch file",
+            "type": "python",
+            "request": "launch",
+            "program": "/opt/ros/humble/bin/ros2",
+            "args": [
+                "launch",
+                "ros_project_bringup",
+                "ros_project.launch.py"
+            ],
+            "console": "integratedTerminal",
+            "env": {
+                "PYTHONUNBUFFERED": "1"
+            }
+        }
+    ]
+}
